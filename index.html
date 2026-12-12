@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Ammu 💗</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&family=Caveat:wght@500;600&display=swap');
+:root{--pink:#ed6b91;--deep:#c83f70;--cream:#fff8ed;--ink:#30243a;--lav:#d9c8f4}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:'DM Sans',sans-serif;color:var(--ink)}
+body{overflow-x:hidden;background:#fff4f6}
+button{font:700 1rem 'DM Sans';border:0;cursor:pointer;transition:transform .2s,filter .2s}
+button:hover{transform:translateY(-3px) scale(1.02);filter:brightness(1.04)}
+button:active{transform:scale(.97)}
+.page{min-height:100svh;width:100%;display:none;position:relative;overflow:hidden;padding:35px 18px 55px;align-items:center;justify-content:center;text-align:center}
+.page.active{display:flex;animation:pageIn .8s both}
+@keyframes pageIn{from{opacity:0;transform:translateY(22px) scale(.985)}to{opacity:1;transform:none}}
+h1,h2{font-family:'Playfair Display',serif;margin:10px 0;line-height:1.12}
+h1{font-size:clamp(2.5rem,8vw,5rem)}h2{font-size:clamp(2rem,6vw,3.6rem)}
+p{line-height:1.7}.script{font-family:'Caveat',cursive;color:var(--deep);font-size:1.7rem}
+.pill{padding:16px 30px;border-radius:40px;background:linear-gradient(135deg,#f17ba0,#d94f80);color:white;box-shadow:0 9px 0 #b83e6a,0 14px 25px #d94f8040;letter-spacing:.2px}
+.pill.light{background:linear-gradient(135deg,#fff,#f8e8f1);color:#6b4560;box-shadow:0 8px 0 #e5cadb,0 14px 24px #aa779433}
+.eyebrow{font-family:'Caveat';font-size:1.5rem;color:#bd557c}
+.sparkle{position:absolute;pointer-events:none;opacity:.75;animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-18px) rotate(12deg)}}
+.heart{position:fixed;z-index:10;pointer-events:none;animation:rise 3.5s linear forwards}
+@keyframes rise{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+#p1{background:radial-gradient(circle at 20% 10%,#fff 0,#fff7f0 55%,#fbe2ec)}
+.envelope-wrap{width:min(620px,94vw);padding:28px 12px}
+.envelope{position:relative;height:270px;max-width:520px;margin:25px auto 32px;background:#f4dfb9;border-radius:12px;box-shadow:0 18px 35px #795c3b30;overflow:hidden;border:2px solid #e6c99b}
+.envelope:before,.envelope:after{content:"";position:absolute;inset:0}
+.envelope:before{background:linear-gradient(145deg,transparent 49.5%,#e8cda4 50%,transparent 50.7%),linear-gradient(35deg,transparent 49.5%,#e8cda4 50%,transparent 50.7%)}
+.flap{position:absolute;z-index:2;left:0;right:0;top:0;height:62%;background:#f8e8ca;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform 1s ease;filter:drop-shadow(0 3px 2px #8c6d4c33)}
+.seal{position:absolute;z-index:3;top:46%;left:50%;transform:translate(-50%,-50%);font-size:3rem;filter:drop-shadow(0 3px 2px #8b4b4b44)}
+.envelope.open .flap{transform:rotateX(180deg)}
+.letter{position:absolute;z-index:1;left:8%;right:8%;bottom:8px;height:80%;background:#fffdf8;border-radius:8px;padding:22px 10px;display:flex;align-items:center;justify-content:center;flex-direction:column;transform:translateY(105%);transition:transform 1.2s cubic-bezier(.2,.8,.2,1) .55s;box-shadow:0 2px 10px #8a6c4933}
+.envelope.open .letter{transform:translateY(-25%)}
+.letter strong{font:700 1.6rem 'Playfair Display';color:var(--deep)}
+#p2{background:radial-gradient(circle at 50% 50%,#202b60,#080d2c 70%);color:white}
+.stars{position:absolute;inset:0;background-image:radial-gradient(#fff 1px,transparent 1.5px);background-size:65px 65px;opacity:.45;animation:twinkle 3s infinite alternate}
+@keyframes twinkle{to{opacity:.85}}
+.yellow{background:linear-gradient(135deg,#ffe98a,#ffbf43);color:#47321d;box-shadow:0 8px 0 #d89526,0 15px 30px #ffce5b55}
+#p3{background:repeating-linear-gradient(90deg,#fff9ee 0 42px,#f5eaff 42px 84px);padding-bottom:80px}
+.party{font-size:clamp(3rem,10vw,6rem);filter:drop-shadow(0 8px 0 #f7d2df);animation:bob 2.5s infinite}
+@keyframes bob{50%{transform:translateY(-12px) rotate(3deg)}}
+.date{display:inline-block;background:#fff;border-radius:30px;padding:10px 22px;box-shadow:0 5px 20px #b48b9c33;font-weight:700;margin:15px}
+.giftrow{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:22px auto}
+.gift{font-size:clamp(2.7rem,8vw,4.5rem);animation:bob 2s infinite}
+.teddy{font-size:7rem;filter:drop-shadow(0 8px 6px #7d557333)}
+#p4{background:radial-gradient(circle,#fff9ee,#ffe5ee)}
+.cake-area{width:min(540px,95vw);position:relative;margin:18px auto 24px;touch-action:pan-y}
+.cake{font-size:clamp(9rem,30vw,15rem);line-height:1.15;display:inline-block;filter:drop-shadow(0 12px 9px #8c557733);position:relative}
+.cake:after{content:"";position:absolute;left:0;right:0;top:49%;border-top:4px dashed #a64b75;opacity:0;transition:.4s}
+.cake.cut:after{opacity:1;transform:rotate(13deg)}
+.cutline{position:absolute;top:0;bottom:0;left:50%;width:5px;border-radius:5px;background:#fff;box-shadow:0 0 10px white;transform:scaleY(0);transform-origin:top;transition:transform .7s;pointer-events:none}
+.cake.cut .cutline{transform:scaleY(1)}
+.hint{color:#95617a;font-size:.95rem}
+#wishBtn{display:none;margin:12px auto}
+#wishBtn.show{display:inline-block;animation:pop .5s both}
+@keyframes pop{from{opacity:0;transform:scale(.5)}to{opacity:1;transform:scale(1)}}
+#p5{background:linear-gradient(145deg,#fff2f5,#f6eaff)}
+.couple{font-size:clamp(5rem,18vw,9rem);animation:heartBeat 2s infinite}
+@keyframes heartBeat{50%{transform:scale(1.06)}}
+.candle{font-size:2rem;display:inline-block;animation:flame .5s infinite alternate}
+@keyframes flame{to{transform:scale(1.15) rotate(4deg);filter:brightness(1.3)}}
+#p6{background:linear-gradient(140deg,#fff5f8,#f5edff);align-items:flex-start}
+.note{width:min(720px,95vw);background:#fffdfb;border:1px solid #f5d9e5;border-radius:24px;padding:clamp(24px,5vw,48px);box-shadow:0 18px 55px #a46d8a20;text-align:left;position:relative}
+.note:before{content:"💗";position:absolute;right:24px;top:16px;font-size:2rem}
+.note p{font-size:1.05rem;white-space:pre-line}
+.signature{font:1.8rem 'Caveat';color:var(--deep);text-align:right}
+#p7{background:radial-gradient(circle at 50% 35%,#ffe5ef,#f6c8df 65%,#eac9f4);flex-direction:column}
+.final-hearts{font-size:3rem;letter-spacing:8px;animation:bob 2s infinite}
+@media(max-width:500px){.page{padding:25px 14px 45px}.envelope{height:220px}.note p{font-size:.98rem}}
+</style></head>
+<body>
+<div class="sparkle" style="top:8%;left:8%">✦</div><div class="sparkle" style="top:17%;right:9%;animation-delay:1s">✧</div>
+<section class="page active" id="p1"><div class="envelope-wrap">
+<div class="eyebrow">a little something ✨</div><h1>There's<br>something <span style="color:#d34f7c">for you Ammu</span></h1>
+<p>A Small Birthday Surprise, Made just for you 💌</p>
+<div class="envelope" id="envelope"><div class="flap"></div><div class="letter"><span>For my favourite person</span><strong>My Ammu 💗</strong><span>Open your heart, there's a surprise!</span></div><div class="seal">💝</div></div>
+<button class="pill" id="openLetter">♡ Open your surprise ✨</button>
+</div></section>
+<section class="page" id="p2"><div class="stars"></div><div style="position:relative;z-index:1"><div class="script" style="color:#ffe99c">Shhh...</div><h1 style="color:#fff">The room is<br>waiting for you.</h1><p style="color:#d6d8f0">Someone left the lights off on purpose...</p><button class="pill yellow" id="lights">Turn on the lights ✨</button></div></section>
+<section class="page" id="p3"><div><div class="eyebrow">Look who's having a birthday...</div><div class="party">🎈🎉🎁</div><h1>Happy Birthday,<br><span style="color:#d34f7c">Ammu</span> ✨</h1><div class="date">💚 13 December</div><p class="script">Yay, you're here! 💕</p><div class="giftrow"><span class="gift">🎁</span><span class="gift" style="animation-delay:.3s">🧸</span><span class="gift" style="animation-delay:.6s">💐</span><span class="gift" style="animation-delay:.9s">🎀</span><span class="gift" style="animation-delay:1.2s">🎁</span></div><div class="teddy">🧸</div><button class="pill" id="more">There's more 🎀</button></div></section>
+<section class="page" id="p4"><div><div class="eyebrow">Cake time</div><h1>Make the first cut ✨</h1><p>Swipe down across the cake, top to bottom.</p><div class="cake-area" id="cakeArea"><div class="cake" id="cake">🎂<div class="cutline"></div></div></div><p class="hint" id="cutHint">Touch and drag down through the cake to cut it 💗</p><button class="pill" id="wishBtn">Make a wish ✨</button></div></section>
+<section class="page" id="p5"><div><div class="couple">👩‍❤️‍👨</div><div style="font-size:3rem">🎂 <span class="candle">🕯️</span></div><h1>Close your eyes...</h1><p>Make a little wish for the year ahead.</p><p class="script">I made my wish 💫</p><button class="pill" id="madeWish">I made my wish 💗</button></div></section>
+<section class="page" id="p6"><div class="note"><div class="eyebrow">A little message from my heart 💌</div><h2>To my Ammu,</h2>
+<p id="loveNote">Happy Birthday, My Pondatii ! ❤️
+
+Un life-la intha birthday romba special-ah irukkanum nu Aasai paduren Muu. Ipo intha msg ah paathu nee smile pandrala Happy ya feel pandra la athu Apaum un life la irukanum .
+   naa unna neraya hurt panni iruka kasta paduthi iruka yen en kitta pesanum nale bayama iruku nu thonara Alavuku naa un kitta en character ra kaamichi iruka Athu Avlo hurt panni irukum nu enaku puriuthu Muu i am very sorry. 
+   I may not be perfect, but I promise to keep choosing you, caring for you, and loving you in all the little ways. Lots of hugs, endless kisses, and a lifetime of happy memories for us. 😘💋
+   Enake Ellame Neetha Muu Nee mattumtha and Enala intha birthday ku gift ethum kuduka mudila athuku sorry muu, Neraya sollanum nu iruku muu ana ithula solla mudiyala ne en kuda irunthana elalme manasu vittu pesalam .
+Once again, Happy Birthday, My love. I love you so much, En Chlm Pondatii ! ❤️</p>
+<div class="signature">Always yours, with love 💋</div><div style="text-align:center;margin-top:28px"><button class="pill" id="lastThing">Last one thing 💞</button></div></div></section>
+<section class="page" id="p7"><div class="final-hearts">💗 💋 💗</div><div class="eyebrow">One last surprise...</div><h1>Happy Birthday,<br><span style="color:#c83f70">Ammu!</span> 🎂</h1><p>You're my favourite person, today and always. 😘</p><button class="pill light" id="reply">Reply the surprise 💌</button><p id="replyText" style="display:none;font:1.8rem 'Caveat';color:#b83e6a">Your smile is my favourite gift. I love you! 💗💋</p></section>
+<script>
+const pages=[...document.querySelectorAll('.page')];let current=0;
+function go(n){pages[current].classList.remove('active');current=n;pages[current].classList.add('active');window.scrollTo({top:0,behavior:'smooth'});sprinkle()}
+function sprinkle(){for(let i=0;i<12;i++){let e=document.createElement('div');e.className='heart';e.textContent=['💗','💋','💕','✨'][Math.floor(Math.random()*4)];e.style.left=Math.random()*100+'vw';e.style.bottom='-25px';e.style.fontSize=(16+Math.random()*22)+'px';e.style.animationDuration=(2.5+Math.random()*2)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),5000)}}
+document.getElementById('openLetter').onclick=()=>{document.getElementById('envelope').classList.add('open');document.getElementById('openLetter').disabled=true;setTimeout(()=>go(1),3000)};
+document.getElementById('lights').onclick=()=>{document.body.style.transition='background 1s';document.body.style.background='#fff4f6';go(2);sprinkle()};
+document.getElementById('more').onclick=()=>go(3);
+let startY=null,cut=false;const area=document.getElementById('cakeArea');
+function start(e){if(cut)return;startY=e.touches?e.touches[0].clientY:e.clientY}
+function end(e){if(cut||startY===null)return;let y=e.changedTouches?e.changedTouches[0].clientY:e.clientY;if(y-startY>45){cut=true;document.getElementById('cake').classList.add('cut');document.getElementById('cutHint').textContent='Yay! The cake is cut! 🎉';document.getElementById('wishBtn').classList.add('show');sprinkle()}startY=null}
+area.addEventListener('touchstart',start,{passive:true});area.addEventListener('touchend',end);area.addEventListener('mousedown',start);area.addEventListener('mouseup',end);
+document.getElementById('wishBtn').onclick=()=>go(4);
+document.getElementById('madeWish').onclick=()=>{document.querySelectorAll('.candle').forEach(x=>x.textContent='🔥');sprinkle();setTimeout(()=>go(5),1800)};
+document.getElementById('lastThing').onclick=()=>go(6);
+document.getElementById('reply').onclick=()=>{document.getElementById('replyText').style.display='block';sprinkle()};
+setInterval(()=>{if(document.visibilityState==='visible'&&Math.random()>.55){let e=document.createElement('span');e.className='sparkle';e.textContent='💗';e.style.left=Math.random()*95+'vw';e.style.top='100vh';e.style.fontSize='18px';e.style.position='fixed';e.style.animation='rise 6s linear forwards';document.body.appendChild(e);setTimeout(()=>e.remove(),6000)}},1800);
+</script></body></html>
